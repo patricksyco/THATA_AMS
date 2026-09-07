@@ -159,10 +159,10 @@ This creates 4 default users with password **`Admin@1234`**:
 
 | Role          | Email                       | Password    |
 |---------------|-----------------------------|-------------|
-| Super Admin   | superadmin@thata.com        | Admin@1234  |
-| Admin         | admin@thata.com             | Admin@1234  |
-| Receptionist  | receptionist@thata.com      | Admin@1234  |
-| Viewer        | viewer@thata.com            | Admin@1234  |
+| Super Admin   | superadmin@gmail.com        | Admin*1234  |
+| Admin         | admin@gmail.com             | Admin*1234  |
+| Receptionist  | receptionist@gmail.com      | Admin*1234  |
+| Viewer        | viewer@gmail.com            | Admin*1234  |
 
 ### Step 6 — Run the application
 
